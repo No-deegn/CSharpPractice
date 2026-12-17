@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#151619">
+<meta name="description" content="Тренажёр экзамена по основам алгоритмизации и программированию C#">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<title>C# Practice — подготовка к экзамену</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <a href="#home" class="brand" aria-label="C# Practice, главная"><span class="brand-mark">C#</span><span><strong>Practice</strong><small>Алгоритмы и C#</small></span></a>
+  <nav id="nav" aria-label="Навигация">
+    <button data-page="home" class="nav-btn"><span class="ni">⌂</span> Главная</button>
+    <button data-page="theory" class="nav-btn"><span class="ni">▤</span> Теория</button>
+    <button data-page="train" class="nav-btn"><span class="ni">◈</span> Тренировка</button>
+    <button data-page="exam" class="nav-btn"><span class="ni">◷</span> Экзамен</button>
+    <button data-page="errors" class="nav-btn"><span class="ni">↻</span> Ошибки <span id="nav-error" class="nav-count"></span></button>
+    <button data-page="stats" class="nav-btn"><span class="ni">▥</span> Статистика</button>
+  </nav>
+  <div class="side-bottom"><div class="small-label">ОФЛАЙН-ТРЕНАЖЁР</div><p>Прогресс сохраняется на устройстве</p><button class="secondary install-btn" hidden data-action="install">Установить приложение</button></div>
+</aside>
+<main class="main" id="main">
+<header class="topbar"><div><span class="eyebrow">ОСНОВЫ АЛГОРИТМИЗАЦИИ</span><h1 id="page-name">Главная</h1></div><div class="top-actions"><span id="save-status" class="save-indicator"><i></i> Прогресс сохранён</span><button class="secondary install-btn" hidden data-action="install">Установить</button></div></header>
+<div id="notice" role="status" hidden></div>
+<section id="view" aria-live="polite"></section>
+<footer>100 вопросов из предоставленного банка · C# Practice</footer>
+</main>
+</div>
+<input type="file" id="importFile" accept=".json,application/json" hidden>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
